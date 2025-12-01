@@ -1,0 +1,12 @@
+dependencies {
+    // JUnit 5 - sin versión, la maneja el BOM de spring-boot-dependencies
+    testImplementation 'org.junit.jupiter:junit-jupiter-api'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
+
+    // Mockito (puedes dejar versión o quitarla; no afecta el problema actual)
+    testImplementation 'org.mockito:mockito-core'
+    testImplementation 'org.mockito:mockito-junit-jupiter'
+
+    // Reactor Test
+    testImplementation 'io.projectreactor:reactor-test'
+}
